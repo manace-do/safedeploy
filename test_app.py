@@ -9,4 +9,4 @@ def test_health():
     client = app.test_client()
     response = client.get("/health")
     assert response.status_code == 200git addd
-    assert response.get_json()["status"] == "not good"
+    assert response.get_json()["status"] == "ok"
